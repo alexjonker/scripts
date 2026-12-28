@@ -272,7 +272,7 @@ NoExtract    = usr/lib/thunarx-3/thunar-wallpaper-plugin.so
 Color
 #NoProgressBar
 CheckSpace
-#VerbosePkgLists
+VerbosePkgLists
 ParallelDownloads = 5
 DownloadUser = alpm
 #DisableSandboxFilesystem
